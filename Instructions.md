@@ -4,7 +4,7 @@
     - #### [Ko-fi Shop](https://github.com/Home-Sweet-Home-Assistant/Comms-Badge-Voice-Assistant/wiki/Ko%E2%80%90fi-Shop)
 - ### [[How to make the Case|How to make the Case]]
     - #### [[The Brass Plate|The Brass Plate]]
-    - #### [[The 3D-Printed Case|The 3D-Printed Case]]
+    - #### [The 3D-Printed Case](https://github.com/Home-Sweet-Home-Assistant/Comms-Badge-Voice-Assistant/wiki/The-3D%E2%80%90Printed-Case)
 - ### [[PCB Building Diagrams|PCB Building Diagrams]]
     - #### [[Farscape Comms Badge|Farscape Comms Badge]]
         - ##### [[v0.1|v0.1]]
