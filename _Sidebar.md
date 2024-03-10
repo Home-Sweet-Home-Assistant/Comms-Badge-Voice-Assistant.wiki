@@ -1,4 +1,4 @@
-[[Home|Home]]
+# [[Home|Home]]
 - ## [[Instructions|Instructions]]
     - ### [[How to Order|How to Order]]
         - #### [[JLCPCB|JLCPCB]]
