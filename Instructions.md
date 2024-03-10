@@ -6,8 +6,8 @@
     - #### [[The Brass Plate|The Brass Plate]]
     - #### [The 3D-Printed Case](https://github.com/Home-Sweet-Home-Assistant/Comms-Badge-Voice-Assistant/wiki/The-3D%E2%80%90Printed-Case)
 - ### [[PCB Building Diagrams|PCB Building Diagrams]]
-    - #### [[Farscape Comms Badge|Farscape Comms Badge]]
-        - ##### [[v0.1|v0.1]]
+    - #### [[Farscape Comms Badge|Farscape Comms Badge Diagrams]]
+        - ##### [[v0.1|v0.1 Diagrams]]
 - ### [[Assembly|Assembly]]
 - ### [[Programming|Programming]]
 - ### [[Use|Use]]
