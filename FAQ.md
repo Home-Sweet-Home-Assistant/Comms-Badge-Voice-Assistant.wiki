@@ -1,0 +1,1 @@
+This page of the Wiki is dedicated to Frequently Asked Questions. It will be filled as common or notable questions are asked in the community.
