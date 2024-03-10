@@ -1,7 +1,7 @@
 - ### [[How to Order|How to Order]]
     - #### [[JLCPCB|JLCPCB]]
     - #### [[PCBWay|PCBWay]]
-    - #### [[Ko-fi Shop|Ko-fi Shop]]
+    - #### [Ko-fi Shop](https://github.com/Home-Sweet-Home-Assistant/Comms-Badge-Voice-Assistant/wiki/Ko%E2%80%90fi-Shop)
 - ### [[How to make the Case|How to make the Case]]
     - #### [[The Brass Plate|The Brass Plate]]
     - #### [[The 3D-Printed Case|The 3D-Printed Case]]
